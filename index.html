@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour contrast checker</title>
+    <link rel="icon" type="image/x-icon" href="./img/TheColourWheel2.png">
+    <link href="styles/style.css" rel="stylesheet">
+    </link>
+    <script defer src="js/colour_logic----.js"></script>
+    <script defer src="js/popup_logic.js"></script>
+</head>
+
+<body>
+    <div id="checker_container">
+        <div class="header_and_intro">
+            <div class="header_and_logo">
+                <h1>Colour contrast checker</h1>
+                <img src="img/logo.svg" class="logo">
+            </div>
+            <div class="intro_text_and_info_button">
+                <p>Select colours to begin. Select the blue information icon for further instruction. <br><strong>The
+                        contrast ratio must be at least 4.5:1. </strong></p>
+                <div class="info_btn" id="info_btn_1"><img src='img/info_icon.svg'></div>
+            </div>
+        </div>
+        <div id="colour_contrast_container">
+            <div class="colour_columns">
+                <div class="colour_column_1">
+                    <div id="contrast_text_and_result">
+                        <p>Contrast ratio:</p>
+                        <p id="contrastRatio">- - -</p>
+                    </div>
+
+                </div>
+                <div class="colour_column_2">
+                    <div class="label_and_input">
+                        <p>Select text colour: </p>
+                        <input type="color" id="foreground_colour" class="favcolor text_colour" name="favcolor"
+                            value="#000000">
+
+                    </div>
+                    <div class="label_and_input">
+                        <p>Select background colour:</p>
+                        <input type="color" id="background_colour" class="favcolor bg_colour" name="favcolor"
+                            value="#E3E3E3">
+                    </div>
+                    <button id="swapBtn">Flip colours<span><img src="img/flip_arrows.svg"
+                                class="arrow_icons"></span></button>
+
+                </div>
+            </div>
+            <div class="results-wrapper">
+                <div id="results">
+                    <div class="background"></div>
+                    <p>The quick brown fox jumps over the lazy dog.</p>
+                </div>
+            </div>
+        </div>
+        <div id="overlay" class="overlay hide">
+            <div id="info_popup_1" class="popup">
+                <div class="popup_content">
+                    <button class="close_popup">&times;</button>
+                    <p>You can use the colour contrast checker to see which colour combinations pass this requirement.
+                        Here's how to use it:</p>
+                    <ul>
+                        <li>Select the text colour by clicking on the coloured bar, then click the dropper icon on the
+                            bottom left hand
+                            side of the panel.</li>
+                        <li>Click on the text you want to check the colour of.</li>
+                        <li>Then, repeat for the background colour.</li>
+                        <li>Your colour contrast result will appear. You will receive a tick if the contrast passes
+                            accessibility
+                            standards, or a cross if it does not.</li>
+                    </ul>
+
+                    <p>Watch the Colour contrast checker help video.</p>
+                    <p><a href="https://holmesglen.ap.panopto.com/Panopto/Pages/Viewer.aspx?id=17abba48-889e-462f-b8ef-b281003a40dc"
+                            target="_blank">https://holmesglen.ap.panopto.com/Panopto/Pages/Viewer.aspx?id=17abba48-889e-462f-b8ef-b281003a40dc</a>
+                    </p>
+
+                    <p><a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html" target="_blank">The
+                            Web Content Accessibility Guidelines (WCAG)</a>
+                        is a set of recommendations for making web content more accessible. One of these guidelines
+                        specifies a minimum level of contrast between text and the background which it sits on. The
+                        contrast ratio must be at least 4.5:1.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
